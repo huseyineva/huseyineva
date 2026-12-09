@@ -1,4 +1,4 @@
-# Merhaba, ben Hüseyin 👋
+# Merhaba,
 
 **Front-End Developer** · Bursa
 
